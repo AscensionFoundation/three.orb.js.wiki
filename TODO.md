@@ -1,0 +1,19 @@
+- Stellar Objects
+    - Stars (High fidelity)
+    - Planets
+        - Tile-map
+    - Rings
+    - Star-field - both as a background and as a navigable object
+- Interface
+    - Orbits & Ribbons
+    - Lines
+    - Text, Signed Distance Field
+    - Grid
+- Data Visualization
+    - Surface Lines
+    - Surface Polygons
+    - Markers
+    - Extrusions
+- Map
+    - Transitions between 3D & 2D surface
+    - Tile-map & Vector-map
