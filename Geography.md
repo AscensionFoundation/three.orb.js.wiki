@@ -10,7 +10,7 @@
     y =  r * sin( phi );
     z =  r * cos( phi ) * sin( theta );
 
-##### To 2D: Web Mercator
+##### To 2D: Web Mercator Projection
     a = latitude * 0.017453292519943295;
     x = 111319.49079327357 * longitude;
     y = 3189068.5 * ln( ( 1.0 + sin( a ) ) / ( 1.0 - sin( a ) ) );
