@@ -4,7 +4,11 @@
         - Tile-map
     - Rings
     - Star-field - both as a background and as a navigable object
+- Infrastructure
+    - Animation
+    - Transition between scales
 - Interface
+    - Camera, focal point based, able to transition from perspective to orthogonal
     - Orbits & Ribbons
     - Lines
     - Text, Signed Distance Field
