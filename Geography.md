@@ -34,6 +34,11 @@ The shortest distance between to geographical coordinates. For additional detail
 
     d = Math.acos( Math.sin( φ1 ) * Math.sin( φ2 ) + Math.cos( φ1 ) * Math.cos( φ2 ) * Math.cos( Δθ ) ) * R;
 
+    vector:
+
+    θ = acos( dot( v2, v1 ) / ( r * r ) );
+    d = θ * r
+
 ##### Bearing
 This is the direction in from one coordinate to another. This follows the great circle and will vary if as the latitude changes. In three dimensional space this is easier as you can just take the difference between the two points and normalize it.
 
