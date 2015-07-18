@@ -10,3 +10,5 @@ Parsec
 
     p = 3.08567758 × 10^16 meters
 
+##### Wrap Within Range
+    value = ( ( value - minimum ) % ( maximum - minimum ) ) + minimum;
