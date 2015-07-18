@@ -20,10 +20,23 @@
     y = 3189068.5 * ln( ( 1.0 + sin( a ) ) / ( 1.0 - sin( a ) ) ); 
 
 ##### Great Circle Distance
-The shortest distance between to geographical coordinates.
+The shortest distance between to geographical coordinates. For additional details, see [reference](http://www.movable-type.co.uk/scripts/latlong.html).
+
+    haversine:
 
     delta_theta = theta_2 - theta_1; // longitude
     delta_phi = phi_2 - phi_2; // latitude
     a = sin( delta_phi / 2 ) ^ 2 + cos( phi_1 ) * cos( phi_2 ) * sin( delta_theta / 2 ) ^ 2;
     c = 2 * atan2( sqrt( a ), sqrt( 1 - a ) );
     d = r * c
+
+    law of cosines:
+
+    d = Math.acos( Math.sin( φ1 ) * Math.sin( φ2 ) + Math.cos( φ1 ) * Math.cos( φ2 ) * Math.cos( Δθ ) ) * R;
+
+##### Bearing
+This is the direction in from one coordinate to another. This follows the great circle and will vary if as the latitude changes. In three dimensional space this is easier as you can just take the difference between the two points and normalize it.
+
+    var y = Math.sin( θ2 - θ1 ) * Math.cos( φ2 );
+    var x = Math.cos( φ1 ) * Math.sin( φ2 ) - Math.sin( φ1 ) * Math.cos( φ2 ) * Math.cos( θ2-θ1 );
+    var bearing = Math.atan2(y, x);
