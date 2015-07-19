@@ -16,6 +16,8 @@
 
 [UN Data](http://data.un.org/)
 
+- [Migration](http://esa.un.org/unmigration/)
+
 [IMF Data](https://www.imf.org/external/data.htm)
 
 [Worldbank Data](http://data.worldbank.org/)
@@ -25,6 +27,8 @@
 [CIA Factbook](https://www.cia.gov/library/publications/the-world-factbook/)
 
 [US Government Open Data](http://www.data.gov/)
+
+[SIPRI Global Arms Trade Data](http://www.sipri.org/databases/armstransfers)
 
 #### Paywall Data
 
