@@ -22,3 +22,10 @@
     L       mean longitude
 
 [Kepler's Planetary Movement](http://www.stargazing.net/kepler/ellipse.html)
+
+#### Frames of Reference
+
+- **Heliocentric:** The sun is at the center
+- **Geocentric:** The earth is at the center, angles are calculated from the center of mass
+- **Geodetic:** The earth is at the center, angles are calculated from the normal. Same as geocentric is the earth is modeled as a sphere.
+- **Galactic Coordinates** - unfortunately still heliocentric, the primary direction is pointing towards the center of the Milky Way.
