@@ -24,8 +24,9 @@
 [Kepler's Planetary Movement](http://www.stargazing.net/kepler/ellipse.html)
 
 #### Frames of Reference
+Unfortunately as we are starting to grasp that we aren't the center of the universe, new frames of references are being made. This means that there are a lot of conversions that need to take place to go between the coordinate systems.
 
-- **Heliocentric:** The sun is at the center
-- **Geocentric:** The earth is at the center, angles are calculated from the center of mass
-- **Geodetic:** The earth is at the center, angles are calculated from the normal. Same as geocentric is the earth is modeled as a sphere.
+- **Heliocentric** - The sun is at the center
+- **Geocentric** - The earth is at the center, angles are calculated from the center of mass
+- **Geodetic** - The earth is at the center, angles are calculated from the normal. Same as geocentric is the earth is modeled as a sphere.
 - **Galactic Coordinates** - unfortunately still heliocentric, the primary direction is pointing towards the center of the Milky Way.
