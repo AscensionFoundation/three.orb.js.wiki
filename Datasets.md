@@ -7,3 +7,21 @@
 [MODIS Product Overview](http://modis.gsfc.nasa.gov/)
 
 [MODIS Level 1 Atmospheric Data](https://ladsweb.nascom.nasa.gov/data/search.html)
+
+#### General
+
+[ITO Maps](http://www.itoworld.com/map/main) - Open data for power distribution, agriculture, etc.
+
+[GENI National Power Grids](http://geni.org/globalenergy/library/national_energy_grid/)
+
+[UN Data](http://data.un.org/)
+
+[IMF Data](https://www.imf.org/external/data.htm)
+
+[Worldbank Data](http://data.worldbank.org/)
+
+[WTO Data](http://stat.wto.org/Home/WSDBHome.aspx?Language=)
+
+[CIA Factbook](https://www.cia.gov/library/publications/the-world-factbook/)
+
+[US Government Open Data](http://www.data.gov/)
