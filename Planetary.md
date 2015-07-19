@@ -21,6 +21,12 @@
     ~omega  longitude of perihelion
     L       mean longitude
 
+[Minor Planet Circulars Orbital Elements](http://www.minorplanetcenter.net/iau/MPCORB.html)
+
+[Astroid Orbital Elements](ftp://ftp.lowell.edu/pub/elgb/astorb.html)
+
+[NORAD Two-Line Elements (Satellites)](http://www.celestrak.com/NORAD/elements/)
+
 [Kepler's Planetary Movement](http://www.stargazing.net/kepler/ellipse.html)
 
 #### Frames of Reference
